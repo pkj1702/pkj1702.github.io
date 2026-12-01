@@ -28,7 +28,7 @@ Jon Barron 템플릿 기반의 정적 사이트입니다. 빌드 과정 없이 `
 | --- | --- |
 | `images/profile.jpg` | 현재 프로필 사진. 변경할 때 같은 파일명으로 덮어쓰기 |
 | `images/prompt_search.png`, `popgen.png`, `cope.png` | 각 논문 teaser figure로 교체 |
-| `images/berkeley.png` | UC Berkeley 공식 로고로 교체 (지금은 임시 이미지) |
+| `images/berkeley.png` | 현재 UC Berkeley 로고. 변경할 때 같은 파일명으로 덮어쓰기 |
 | `assets/Kyungjoon_Park_CV.pdf` | 전화번호가 들어 있습니다. 공개 전에 번호를 뺀 버전으로 교체 권장 |
 | `index.html` 상단 링크 | 주석 처리된 GitHub / LinkedIn / Google Scholar 링크에 본인 주소를 넣고 주석 해제 |
 
